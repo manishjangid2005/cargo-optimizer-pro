@@ -4,8 +4,8 @@ import streamlit as st
 import plotly.express as px
 from pathlib import Path
 
-st.set_page_config(page_title="Cargo Optimizer Pro", layout="wide")
-st.title("🚚 Cargo Optimizer Pro - Fractional Knapsack Dashboard")
+st.set_page_config(page_title="Cargo Optimizer Pro", page_icon="🚚", layout="wide")
+st.title("🚚 Cargo Optimizer Pro – Smart Logistics Loading System")
 st.write("Upload a cargo CSV or use provided sample dataset. Optimizes loading for maximum profit (fractional allowed).")
 
 st.sidebar.header("Options")
@@ -129,4 +129,5 @@ with col2:
         st.write("No items loaded.")
 
 st.markdown("---")
-st.info("Developed: Fractional Knapsack (Greedy). Time Complexity: O(n log n) due to sorting. You can upload your own CSV with columns: Item,Weight,Profit,Category (optional).")
+st.markdown("**Developed by [Manish Jangid](https://github.com/manishjangid2005)** | Data-driven Logistics Dashboard using Fractional Knapsack (Greedy Algorithm)")
+
