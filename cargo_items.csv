@@ -1,0 +1,16 @@
+Item,Weight,Profit,Category,Volume,Destination
+Basmati Rice,120,900,Food,0.12,Hyderabad
+Wheat Bags,200,1400,Food,0.2,Lucknow
+Edible Oil,50,500,Food,0.05,Delhi
+Sugar,80,420,Food,0.08,Mumbai
+Cement Bags,500,1200,Construction,0.5,Ahmedabad
+Steel Rods (bundle),300,1600,Construction,0.3,Pune
+Pharmaceuticals,30,1200,Medicine,0.02,Chennai
+Electronics (TV),40,2200,Electronics,0.04,Bengaluru
+Mobile Phones (box),25,1800,Electronics,0.02,Noida
+Fertilizer Bags,150,750,Agriculture,0.15,Kanpur
+Paint Drums,70,390,Household,0.07,Surat
+Frozen Foods (crate),60,540,Food,0.06,Kochi
+Glassware (crate),35,260,Household,0.03,Agra
+Textile Rolls,250,1100,Textiles,0.25,Surat
+Laptop Boxes,20,1500,Electronics,0.015,Gurgaon
