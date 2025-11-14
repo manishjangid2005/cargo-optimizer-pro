@@ -1,5 +1,7 @@
 # Cargo Optimizer Pro
 
+Live Link is https://cargo-optimizer.streamlit.app/
+
 Quick notes to get the project running on Windows (PowerShell):
 
 1. Install Python 3.8+ and ensure `python` is on your PATH.
